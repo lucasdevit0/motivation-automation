@@ -2474,5 +2474,15 @@
     "gratitudePhrase": "Take time to notice the familiar rhythms that quietly support you—whether it's the steady hum of your workspace or a comforting routine that anchors your day. Recognizing these small constants allows you to appreciate the stability they offer in moments of flux.",
     "famousQuote": "The future depends on what you do today.",
     "quoteAuthor": "Mahatma Gandhi"
+  },
+  {
+    "sentAt": "2026-11-28T19:08:05.900Z",
+    "model": "openai/gpt-4.1-nano",
+    "recipientCount": 4,
+    "motivationalPhrase": "Today, consider pinpointing one small decision that aligns with your overall well-being—whether it's setting a boundary, taking a brief pause, or organizing a workspace. These choices are the building blocks of resilience and clarity, especially when life feels layered and demanding. Trust that consistent, manageable steps create sustained momentum.",
+    "healthSuggestion": "Set aside three minutes to focus on your breathing, inhaling gently through your nose and exhaling slowly. This simple practice can lower stress levels and help you approach your tasks with a steadier, more focused mind, making your energy more sustainable throughout the day.",
+    "gratitudePhrase": "Reflect on the quiet, dependable routines that support your daily flow—like a morning ritual, a familiar sound, or a small act of kindness from someone close. Recognizing these everyday constants can deepen your appreciation for the stability they provide amidst the busyness.",
+    "famousQuote": "The only limit to our realization of tomorrow will be our doubts today.",
+    "quoteAuthor": "Franklin D. Roosevelt"
   }
 ]
