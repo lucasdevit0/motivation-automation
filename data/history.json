@@ -2484,5 +2484,15 @@
     "gratitudePhrase": "Reflect on the quiet, dependable routines that support your daily flow—like a morning ritual, a familiar sound, or a small act of kindness from someone close. Recognizing these everyday constants can deepen your appreciation for the stability they provide amidst the busyness.",
     "famousQuote": "The only limit to our realization of tomorrow will be our doubts today.",
     "quoteAuthor": "Franklin D. Roosevelt"
+  },
+  {
+    "sentAt": "2026-11-29T19:33:01.377Z",
+    "model": "openai/gpt-4.1-nano",
+    "recipientCount": 4,
+    "motivationalPhrase": "In the midst of your busy day, pause to identify one small action that directly supports your goals or values. It’s often these quiet, purposeful steps that create the foundation for longer-term clarity and progress. Trust your ability to shape your experience with each manageable choice.",
+    "healthSuggestion": "Today, dedicate a moment to consciously stand or sit upright for a couple of minutes, paying attention to your posture and breath. This simple act can improve circulation, reduce tension, and bring a sense of grounded presence to your day.",
+    "gratitudePhrase": "Notice the familiar details—perhaps the steady rhythm of your daily routine or a small gesture that brings comfort. Recognizing these constants helps build a subtle sense of stability and appreciation amid the fluctuating demands of life.",
+    "famousQuote": "What lies behind us and what lies before us are tiny matters compared to what lies within us.",
+    "quoteAuthor": "Ralph Waldo Emerson"
   }
 ]
