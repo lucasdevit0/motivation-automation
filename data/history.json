@@ -2494,5 +2494,15 @@
     "gratitudePhrase": "Notice the familiar details—perhaps the steady rhythm of your daily routine or a small gesture that brings comfort. Recognizing these constants helps build a subtle sense of stability and appreciation amid the fluctuating demands of life.",
     "famousQuote": "What lies behind us and what lies before us are tiny matters compared to what lies within us.",
     "quoteAuthor": "Ralph Waldo Emerson"
+  },
+  {
+    "sentAt": "2026-12-01T00:22:07.840Z",
+    "model": "openai/gpt-4.1-nano",
+    "recipientCount": 4,
+    "motivationalPhrase": "Today offers a quiet opportunity to step back and assess one small part of your day. Focus on making a clear, manageable choice—whether organizing a file, sending a message, or setting a boundary. These incremental steps affirm your capacity to shape your experience, even amidst complexity.",
+    "healthSuggestion": "Pick one moment for a brief, mindful stretch—perhaps a gentle twist or shoulder roll before you dive into your next task. Physical movement, even in small doses, supports circulation and eases tension, giving your body and mind a subtle but meaningful reset.",
+    "gratitudePhrase": "Reflect on the small, dependable routines that quietly support your well-being—like the familiar sound of your keys or the routine of a midday break. Recognizing these constants can help you feel rooted and appreciative amid the demands of daily life.",
+    "famousQuote": "The way to get started is to quit talking and begin doing.",
+    "quoteAuthor": "Walt Disney"
   }
 ]
