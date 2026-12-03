@@ -2514,5 +2514,15 @@
     "gratitudePhrase": "Pay attention to the subtle, often unnoticed moments that sustain you—like a shared smile, a helpful gesture, or a quiet pause. Appreciating these small yet meaningful interactions deepens your sense of connection and grounding in daily life.",
     "famousQuote": "Do what you can, with what you have, where you are.",
     "quoteAuthor": "Theodore Roosevelt"
+  },
+  {
+    "sentAt": "2026-12-03T13:51:47.544Z",
+    "model": "openai/gpt-4.1-nano",
+    "recipientCount": 4,
+    "motivationalPhrase": "Each day, you have the chance to make a choice that subtly shifts your perspective or eases a burden. Sometimes, the most meaningful progress comes from recognizing where your efforts can be most effective today, rather than trying to do everything at once. Trust that these small, deliberate steps keep you aligned with your longer-term path.",
+    "healthSuggestion": "Today, pick one routine—like drinking a glass of water first thing—and do it consciously. Simple acts like this support your body’s natural rhythms and remind you that small adjustments can have a lasting impact on your energy and focus.",
+    "gratitudePhrase": "Notice the familiar details that quietly hold your day together—the comfort of a routine, a kind word from a colleague, or a moment of quiet in your schedule. Acknowledging these constants helps maintain your sense of stability and appreciation amid life's constant flow.",
+    "famousQuote": "The best way to get started is to quit talking and begin doing.",
+    "quoteAuthor": "Walt Disney"
   }
 ]
