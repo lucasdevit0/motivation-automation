@@ -2524,5 +2524,15 @@
     "gratitudePhrase": "Notice the familiar details that quietly hold your day together—the comfort of a routine, a kind word from a colleague, or a moment of quiet in your schedule. Acknowledging these constants helps maintain your sense of stability and appreciation amid life's constant flow.",
     "famousQuote": "The best way to get started is to quit talking and begin doing.",
     "quoteAuthor": "Walt Disney"
+  },
+  {
+    "sentAt": "2026-12-04T19:54:40.769Z",
+    "model": "openai/gpt-4.1-nano",
+    "recipientCount": 4,
+    "motivationalPhrase": "Today, focus on one small decision that can make a difference in how you feel or perform. It could be setting a clear boundary or taking a moment to organize your thoughts. These quiet choices reinforce your capacity to manage your energy and attention with intention.",
+    "healthSuggestion": "Choose to incorporate a short, intentional pause for stretching or deep breathing during your day. This simple practice can re-center your attention, reduce physical tension, and boost your capacity to handle tasks with clarity.",
+    "gratitudePhrase": "Take a moment to recognize the familiar routines or small acts of support around you — perhaps a dependable routine or a kind gesture from a colleague. Noticing these steady elements helps anchor your day and nurtures a sense of steady appreciation.",
+    "famousQuote": "It does not matter how slowly you go as long as you do not stop.",
+    "quoteAuthor": "Confucius"
   }
 ]
