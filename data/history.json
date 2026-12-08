@@ -2564,5 +2564,15 @@
     "gratitudePhrase": "Pause to appreciate the little rituals—like your morning coffee, a kind exchange, or the quiet moments between tasks—that quietly sustain your day. Recognizing these familiar anchors helps nurture a sense of steady presence amid the busyness.",
     "famousQuote": "The future depends on what you do today.",
     "quoteAuthor": "Mahatma Gandhi"
+  },
+  {
+    "sentAt": "2026-12-08T22:38:26.007Z",
+    "model": "openai/gpt-4.1-nano",
+    "recipientCount": 4,
+    "motivationalPhrase": "Today invites you to focus on one small action that aligns with your values or current needs. When you intentionally choose where to direct your effort, you reinforce your ability to shape your day with purpose. These modest steps, taken consistently, create a foundation of confidence and clarity.",
+    "healthSuggestion": "Find a moment to pause and take a slow, deep breath before diving into your next task. This simple act helps reset your nervous system, reducing stress and improving your focus for whatever comes next.",
+    "gratitudePhrase": "Notice the familiar routines or small gestures that support your daily rhythm—be it a familiar route, a comforting sound, or a brief exchange. Recognizing these constants deepens your appreciation for the steadiness they provide in a busy life.",
+    "famousQuote": "Your work is going to fill a large part of your life, and the only way to be truly satisfied is to do what you believe is great work.",
+    "quoteAuthor": "Steve Jobs"
   }
 ]
