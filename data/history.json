@@ -2594,5 +2594,15 @@
     "gratitudePhrase": "Observe the quiet supports in your daily routine—a familiar sound, a dependable routine, or a kind word from someone nearby. Appreciating these small constants reinforces your connection to stability amid life's constant movement.",
     "famousQuote": "Success is not the key to happiness. Happiness is the key to success.",
     "quoteAuthor": "Albert Schweitzer"
+  },
+  {
+    "sentAt": "2026-12-16T20:25:42.993Z",
+    "model": "openai/gpt-4.1-nano",
+    "recipientCount": 4,
+    "motivationalPhrase": "Today, identify one moment where you can bring your full attention to what you're doing, even if it's just for a few minutes. Such deliberate focus can smooth out the bumps of a busy day and give you a sense of mastery over your unfolding experience. Remember, small, consistent attentiveness builds resilience over time.",
+    "healthSuggestion": "Pick a specific time today to stand up and do a quick set of gentle stretches, especially focusing on your neck, shoulders, and back. This brief routine supports your physical health and can clear mental fog, helping you stay grounded as your day unfolds.",
+    "gratitudePhrase": "Take a quiet moment to notice the everyday touches that provide comfort—perhaps the familiar hum of your home, the routine of a morning coffee, or a brief exchange that lifted your mood. Recognizing these small constants nurtures a sense of stability and gratitude amid daily complexities.",
+    "famousQuote": "The secret of getting ahead is getting started.",
+    "quoteAuthor": "Mark Twain"
   }
 ]
