@@ -2604,5 +2604,15 @@
     "gratitudePhrase": "Take a quiet moment to notice the everyday touches that provide comfort—perhaps the familiar hum of your home, the routine of a morning coffee, or a brief exchange that lifted your mood. Recognizing these small constants nurtures a sense of stability and gratitude amid daily complexities.",
     "famousQuote": "The secret of getting ahead is getting started.",
     "quoteAuthor": "Mark Twain"
+  },
+  {
+    "sentAt": "2026-12-17T17:20:26.644Z",
+    "model": "openai/gpt-4.1-nano",
+    "recipientCount": 4,
+    "motivationalPhrase": "Today, focus on making one decision that genuinely reflects your priorities. It’s easy to get caught up in the immediate demands, but it’s often the small, meaningful choices that shape your broader sense of control. Trust that even the tiniest step can build momentum toward your bigger intentions.",
+    "healthSuggestion": "Take three intentional deep breaths before your next break, slowly inhaling through your nose and exhaling through your mouth. This practice can ground your energy and clear mental clutter, allowing you to approach tasks with more focus and calmness.",
+    "gratitudePhrase": "Pause to notice the ordinary comforts—like the way sunlight filters into your space or the familiar sound of your morning routine—that quietly support your day. Recognizing these subtle supports invites a deeper appreciation for the steady anchors in your life.",
+    "famousQuote": "It does not matter how slowly you go as long as you do not stop.",
+    "quoteAuthor": "Confucius"
   }
 ]
