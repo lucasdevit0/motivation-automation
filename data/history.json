@@ -2644,5 +2644,15 @@
     "gratitudePhrase": "Take a moment to notice the small, dependable routines that quietly sustain your daily life—whether it’s a familiar sound, a supportive gesture, or just a moment of calm. Recognizing these steady elements deepens your appreciation for the ordinary stability that underpins your days.",
     "famousQuote": "It is not the strongest of the species that survive, nor the most intelligent, but the one most responsive to change.",
     "quoteAuthor": "Charles Darwin"
+  },
+  {
+    "sentAt": "2026-12-21T20:27:28.543Z",
+    "model": "openai/gpt-4.1-nano",
+    "recipientCount": 4,
+    "motivationalPhrase": "Every day presents a fresh chance to align your actions with your values. It’s in those moments of small, purposeful decisions that you build confidence in your capacity to navigate complexity. Remember, consistency in these choices nurtures long-term resilience.",
+    "healthSuggestion": "Today, set a concrete goal to move your body for ten minutes—whether it’s a brisk walk, stretching, or gentle yoga. Moving regularly supports your energy levels and mental clarity, helping you meet daily demands more effectively.",
+    "gratitudePhrase": "Notice the subtle ways your daily environment offers support—like a favorite meal, a reassuring routine, or a moment of quiet. Appreciating these small constants helps ground you amid the unpredictability of life.",
+    "famousQuote": "The future depends on what you do today.",
+    "quoteAuthor": "Mahatma Gandhi"
   }
 ]
