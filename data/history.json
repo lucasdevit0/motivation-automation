@@ -2684,5 +2684,15 @@
     "gratitudePhrase": "Reflect on the moments—however ordinary—that quietly uphold your well-being, such as a supportive conversation or a brief quiet pause. Recognizing these small but vital supports deepens your connection to what sustains you.",
     "famousQuote": "The secret of getting ahead is getting started.",
     "quoteAuthor": "Mark Twain"
+  },
+  {
+    "sentAt": "2026-12-25T17:56:45.760Z",
+    "model": "openai/gpt-4.1-nano",
+    "recipientCount": 4,
+    "motivationalPhrase": "Today, choose one moment to pause and assess whether your actions are aligned with your core intentions. Small, conscious choices in these moments build trust in your capability to handle complex days without feeling overwhelmed. Each deliberate step affirms your ability to shape your day thoughtfully.",
+    "healthSuggestion": "Identify one specific time today to stand up from your desk and take a five-minute stretch or walk. Physical movement not only revitalizes your body but also creates a mental reset, helping you maintain focus and energy amid your busy schedule.",
+    "gratitudePhrase": "Notice the small routines or familiar sights that offer a sense of stability—like a regular reply, a comforting sound, or a simple gesture from someone near you. Appreciating these constants deepens your connection to everyday life’s quiet support in the midst of busyness.",
+    "famousQuote": "Do what you can, with what you have, where you are.",
+    "quoteAuthor": "Theodore Roosevelt"
   }
 ]
